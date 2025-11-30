@@ -5,7 +5,7 @@
 이 Python 스크립트는 여러 명의 수신자에게 각기 다른 PDF 파일을 자동으로 발송합니다. 이 스크립트는 각 수신자의 이름에 맞는 PDF 파일을 자동으로 첨부하여 이메일을 발송하는 기능을 제공합니다. 주로 **개인 공문**이나 **수료증**과 같은 맞춤형 문서를 여러 명에게 한 번에 보내는 데 유용합니다.
 
 ### 주요 기능:
-- CSV 파일을 통해 수신자의 이메일 목록을 읽어 각 수신자에게 맞는 PDF를 발송
+- 엑셀 파일을 통해 수신자의 이메일 목록을 읽어 각 수신자에게 맞는 PDF를 발송
 - PDF 파일명은 수신자의 이름과 매칭
 - Gmail SMTP를 사용하여 이메일 발송
 
@@ -42,10 +42,10 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 ### 4. 파일 준비
-a. CSV 파일 (recipients.csv)
-수신자 목록이 포함된 CSV 파일을 준비합니다. CSV 파일의 형식은 다음과 같아야 합니다:
+a. 엑셀 파일 (recipients.xlsx)
+수신자 목록이 포함된 xlsx 파일을 준비합니다. xlsx 파일의 형식은 다음과 같아야 합니다:
 
-```csv
+```xlsx
 name,email
 김철수,chulsoo@example.com
 이영희,younghee@example.com
